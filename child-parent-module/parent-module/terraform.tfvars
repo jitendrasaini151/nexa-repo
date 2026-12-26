@@ -2,15 +2,7 @@ rgs = {
   rg1 = {
     rg_name  = "rg-jitu-01"
     location = "central india"
-  }
-   rg2 = {
-    rg_name  = "rg-jitu-007"
-    location = "central india"
-  }
-    rg3 = {
-    rg_name  = "rg-jitu-999"
-    location = "central india"
-  }
+  }  
 }
 
 vnets = {
